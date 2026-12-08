@@ -36,7 +36,7 @@ python scripts\download_dataset.py
 jupyter lab notebooks\01_initial_data_inspection.ipynb
 ```
 
-If `py` is unavailable, use `python` in the first command. The notebook also downloads and extracts the dataset automatically when its three source files are missing.
+If neither `py` nor `python` is on your PATH but Anaconda is installed in the default Windows location, create the environment with `& "$env:USERPROFILE\anaconda3\python.exe" -m venv .venv`. Adjust the executable path if Anaconda is installed elsewhere. The notebook also downloads and extracts the dataset automatically when its three source files are missing.
 
 ## Project layout
 
