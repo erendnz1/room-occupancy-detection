@@ -17,7 +17,7 @@ Student IDs will be added before the final course submission.
 - Source: [UCI Occupancy Detection](https://archive.ics.uci.edu/dataset/357/occupancy+detection), dataset 357
 - Download: [UCI dataset ZIP](https://archive.ics.uci.edu/static/public/357/occupancy+detection.zip)
 - DOI: [10.24432/C5X01N](https://doi.org/10.24432/C5X01N)
-- The archive provides `datatraining.txt`, `datatest.txt`, and `datatest2.txt`. Keep these original chronological splits intact when evaluating models; do not combine them and make a random split.
+- The archive provides `datatraining.txt`, `datatest.txt`, and `datatest2.txt`. Keep these official source splits available for evaluation; do not erase their labels with a random split.
 - The five sensor inputs are temperature, relative humidity, light, CO2, and humidity ratio. `date` is available for time-based analysis, and `Occupancy` is the target.
 - The dataset is distributed under CC BY 4.0. Cite the source and paper in any report or presentation.
 
@@ -33,6 +33,7 @@ py -m venv .venv
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 python scripts\download_dataset.py
+python scripts\build_dataset_csv.py
 jupyter lab notebooks\01_initial_data_inspection.ipynb
 ```
 
@@ -51,7 +52,7 @@ scripts/
   download_dataset.py
 ```
 
-The first notebook covers dataset loading and initial inspection. EDA, the hypothesis test, preprocessing, model training, evaluation, and final English interpretation will be added in later project work. The final course hand-in also requires a completed notebook, report PDF, `dataset.csv`, and a README containing all member IDs.
+The first notebook covers dataset loading and initial inspection. `scripts/build_dataset_csv.py` creates the submission-ready `dataset.csv` with a `source_split` column so the UCI files can be combined without losing their original labels. EDA, the hypothesis test, preprocessing, model training, evaluation, and final English interpretation will be added in later project work. The final course hand-in also requires a completed notebook, report PDF, `dataset.csv`, and a README containing all member IDs.
 
 ## Branch workflow
 

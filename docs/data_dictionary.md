@@ -11,7 +11,8 @@ Source: [UCI Occupancy Detection, dataset 357](https://archive.ics.uci.edu/datas
 | `CO2` | Sensor input | Carbon dioxide concentration | ppm |
 | `HumidityRatio` | Sensor input | Humidity ratio derived from temperature and relative humidity | kg water vapor / kg air |
 | `Occupancy` | Target | Whether the room was occupied | `0` = not occupied; `1` = occupied |
+| `source_split` | Provenance metadata | Original UCI source file used for the row | `datatraining`, `datatest`, or `datatest2` |
 
 Some packaged versions may include an additional record `id`. Treat it as an identifier, not as an environmental measurement or model input. Confirm the exact columns in each downloaded split before analysis.
 
-The archive has three source files: `datatraining.txt`, `datatest.txt`, and `datatest2.txt`. The project keeps these splits separate to avoid leakage between near-adjacent time-series observations.
+The archive has three source files: `datatraining.txt`, `datatest.txt`, and `datatest2.txt`. The generated `dataset.csv` adds `source_split` to retain the original file identity. Use that field when evaluating models; do not replace the official splits with a random split.
