@@ -7,8 +7,8 @@ A three-person course project that studies whether environmental sensor readings
 | Member | Main responsibility | Student ID |
 | --- | --- | --- |
 | Eren | Dataset, exploratory analysis, and preprocessing | To be added |
-| Emir | Classification models | To be added |
-| Mirsat | Evaluation, comparison, and interpretation | To be added |
+| Emir | Classification models | 221015035 |
+| Mirsat | Evaluation, comparison, and interpretation | 221015018 |
 
 Student IDs will be added before the final course submission.
 
