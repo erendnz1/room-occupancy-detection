@@ -10,8 +10,6 @@ A three-person course project that studies whether environmental sensor readings
 | Emir | Classification models | 221015035 |
 | Mirsat | Evaluation, comparison, and interpretation | 221015018 |
 
-Student IDs will be added before the final course submission.
-
 ## Dataset
 
 - Source: [UCI Occupancy Detection](https://archive.ics.uci.edu/dataset/357/occupancy+detection), dataset 357
@@ -47,12 +45,17 @@ data/
   processed/             Derived files for the final submission
 notebooks/
   01_initial_data_inspection.ipynb
+  02_modeling.ipynb
+  03_evaluation.ipynb
 reports/figures/         Exported figures for the report
 scripts/
   download_dataset.py
+  build_dataset_csv.py
+submission/
+  Group08_RoomOccupancyDetection/   Course hand-in: notebook, report, dataset, README
 ```
 
-The [analysis notebook](notebooks/01_initial_data_inspection.ipynb) covers data quality, five exploratory figures, a block bootstrap analysis of the difference in mean light, and preprocessing. Run all cells to create the five-sensor input tables (`X`), occupancy labels (`y`), and inputs standardized using the training file (`X_scaled`). Each dictionary has separate entries for `datatraining`, `datatest`, and `datatest2`. For model tuning, use raw `X` with preprocessing fitted within each training fold. Model training, evaluation, and the final project conclusion are the next team tasks.
+The [analysis notebook](notebooks/01_initial_data_inspection.ipynb) covers data quality, five exploratory figures, a block bootstrap analysis of the difference in mean light, and preprocessing. Run all cells to create the five-sensor input tables (`X`), occupancy labels (`y`), and inputs standardized using the training file (`X_scaled`). Each dictionary has separate entries for `datatraining`, `datatest`, and `datatest2`. For model tuning, use raw `X` with preprocessing fitted within each training fold. Model tuning is in [02_modeling](notebooks/02_modeling.ipynb) and evaluation in [03_evaluation](notebooks/03_evaluation.ipynb). The single notebook handed in for the course is in [submission](submission/Group08_RoomOccupancyDetection/).
 
 ## Branch workflow
 
