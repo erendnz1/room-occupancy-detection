@@ -23,6 +23,9 @@ Download: https://archive.ics.uci.edu/static/public/357/occupancy+detection.zip
 DOI:      https://doi.org/10.24432/C5X01N
 License:  CC BY 4.0
 
+Project repository (public):
+          https://github.com/erendnz1/room-occupancy-detection
+
 dataset.csv combines the three original UCI files (datatraining, datatest,
 datatest2) in time order. The column source_split records the original file of
 each row. The unnamed row index of the UCI files is not used.
